@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stretch Snacks — 60‑Second Break Builder</title>
+  <meta name="description" content="Generate a tiny 60‑second stretch break routine with a simple timer." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">SS</div>
+      <div>
+        <h1>Stretch Snacks</h1>
+        <p class="sub">A tiny 60‑second break builder for humans who forget to move.</p>
+      </div>
+    </div>
+
+    <div class="controls" role="group" aria-label="Routine controls">
+      <label class="field">
+        <span>Vibe</span>
+        <select id="vibe">
+          <option value="focus">Focus</option>
+          <option value="chill">Chill</option>
+          <option value="posture">Posture</option>
+          <option value="energy">Energy</option>
+        </select>
+      </label>
+
+      <label class="field">
+        <span>Length</span>
+        <select id="length">
+          <option value="60">60s</option>
+          <option value="90">90s</option>
+          <option value="120">120s</option>
+        </select>
+      </label>
+
+      <button id="new" class="primary">New routine</button>
+      <button id="start">Start</button>
+      <button id="pause" disabled>Pause</button>
+      <button id="reset" disabled>Reset</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel">
+      <div class="topline">
+        <div>
+          <h2 id="routineTitle">Your routine</h2>
+          <p class="hint">No equipment, no guilt. Stop if it hurts.</p>
+        </div>
+
+        <div class="timer" aria-live="polite">
+          <div class="time" id="time">01:00</div>
+          <div class="timerRow">
+            <label class="toggle">
+              <input type="checkbox" id="sound" checked />
+              <span>Sound</span>
+            </label>
+            <button id="copy" class="ghost">Copy</button>
+            <button id="download" class="ghost">Download</button>
+          </div>
+        </div>
+      </div>
+
+      <ol id="steps" class="steps" aria-label="Routine steps"></ol>
+
+      <footer class="footer">
+        <p>
+          Tip: set a recurring reminder and keep this tab open.
+          <span class="kbd">Space</span> start/pause · <span class="kbd">N</span> new routine
+        </p>
+      </footer>
+    </section>
+
+    <section class="panel side">
+      <h3>What is this?</h3>
+      <p>
+        Stretch Snacks makes micro‑breaks frictionless: pick a vibe, get a mini routine,
+        and run it with a simple timer.
+      </p>
+      <h3>Safety</h3>
+      <ul>
+        <li>Move gently; no bouncing.</li>
+        <li>Stop if you feel sharp pain, dizziness, or numbness.</li>
+        <li>If you have an injury: treat this as a suggestion, not a prescription.</li>
+      </ul>
+
+      <div class="badge" id="noveltyBadge" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
